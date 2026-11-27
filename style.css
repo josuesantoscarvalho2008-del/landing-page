@@ -8,48 +8,7 @@ body{
     color: #111827;
 }
 
-@media (max-width: 768px){
-   .menu-toggle{
-    display: flex;
-   }
 
-   .navbar{
-    flex-wrap: wrap;
-   }
-
-   .nav-links{
-    flex-direction: column;
-    align-items: flex-start;
-    width: 100%;
-    background-color: #4f46e5;
-    padding: 1rem 2rem;
-    display: none;
-    animation: slideDown 0.3s ease forwards;
-   }
-
-   .nav-links .show{
-    display: flex;
-   }
-   @keyframes slideDown{
-    from{
-        opacity: 1;
-        transform: translateY(-10px);
-    }
-    to{
-        opacity: 1;
-        transform: translateY(0);
-    }
-   }
-   .menu-toggle.active .bar:nth-child(1){
-    transform: translateY(8px) rotate(45deg);
-   }
-   .menu-toggle.active .bar:nth-child(2){
-    opacity: 0;
-   }
-   .menu-toggle.active .bar:nth-child(3){
-    transform: translateY(-8px) rotate(-45deg);
-   }
-}
 
 .navbar{
     background-color: #4f46e5;
@@ -106,7 +65,7 @@ body{
 
 .hero{
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
     padding: 4rem 2rem;
@@ -134,9 +93,8 @@ body{
 }
 
 .hero-imagem img{
-    max-width: 80%;
+    max-width: 900%;
     height: auto;
-    border: auto auto ;
 }
 
 .btn-cta{
@@ -250,4 +208,81 @@ body{
     margin-bottom: 1rem;
     font-size: 1.2rem;
     font-weight: bold;
+}
+
+@media (max-width: 768px){
+   .menu-toggle{
+    display: flex;
+   }
+
+   .navbar{
+    flex-wrap: wrap;
+   }
+
+   .nav-links{
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    background-color: #4f46e5;
+    padding: 1rem 2rem;
+    display: none;
+    animation: slideDown 0.3s ease forwards;
+   }
+
+   .nav-links.show{
+    display: flex;
+   }
+
+   @keyframes slideDown{
+    from{
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+   }
+   .menu-toggle.active .bar:nth-child(1){
+    transform: translateY(8px) rotate(45deg);
+   }
+   .menu-toggle.active .bar:nth-child(2){
+    opacity: 0;
+   }
+   .menu-toggle.active .bar:nth-child(3){
+    transform: translateY(-8px) rotate(-45deg);
+   }
+
+   .hero{
+    flex-direction: column;
+    text-align: center;
+   }
+
+   .hero-texto{
+    max-width: 100%;
+   }
+
+   .hero-imagem{
+    margin-top: 2rem;
+   }
+
+   .cards{
+    flex-direction: column;
+    align-items: center;
+   }
+
+   .card{
+    max-width: 100%;
+    width: 90%;
+   }
+
+   .depoimentos-grid{
+    flex-direction: column;
+    align-items: center;
+   }
+
+   .depoimento{
+    max-width: 90%;
+   }
+
 }
